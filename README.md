@@ -1,6 +1,6 @@
 ## Lívia Moreira Teixeira
 
-Estagiária de TI em uma empresa multinacional e estudante de **Análise e Desenvolvimento de Sistemas**. Desenvolvo sistemas completos, do banco de dados à interface, e automações para tarefas repetitivas. Busco oportunidades em **desenvolvimento de software, análise de sistemas, automação e dados**.
+Estagiária de Programação e Análise de Sistemas em uma empresa multinacional e estudante de **Análise e Desenvolvimento de Sistemas**. Desenvolvo sistemas completos, do banco de dados à interface, e automações para tarefas repetitivas. Busco oportunidades em **desenvolvimento de software, análise de sistemas, automação e dados**.
 
 ### Tecnologias
 
