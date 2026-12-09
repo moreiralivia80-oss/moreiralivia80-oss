@@ -4,7 +4,7 @@ Estagiária de Programação e Análise de Sistemas em uma empresa multinacional
 
 ### Tecnologias
 
-C# · .NET · ASP.NET Core · Entity Framework Core · Windows Forms · xUnit · Python · Pandas · Scikit-Learn · Flask · SQL · SQLite · Git · UiPath (RPA)
+C# · .NET · ASP.NET Core · Entity Framework Core · Windows Forms · xUnit · Python · Pandas · Scikit-Learn · Flask · SQL · SQLite · Git · UiPath (RPA) · AWS
 
 ### Projetos em destaque
 
@@ -23,6 +23,7 @@ C# · .NET · ASP.NET Core · Entity Framework Core · Windows Forms · xUnit ·
 - Técnico em Tecnologia da Informação, Senac
 - CS50: Introduction to Computer Science, Harvard University
 - Formação em RPA com UiPath
+- AWS Cloud Practitioner Essentials (curso concluído), AWS Training & Certification
 
 ### Contato
 
