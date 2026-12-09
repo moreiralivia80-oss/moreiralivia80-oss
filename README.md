@@ -23,7 +23,7 @@ C# · .NET · ASP.NET Core · Entity Framework Core · Windows Forms · xUnit ·
 - Técnico em Tecnologia da Informação, Senac
 - CS50: Introduction to Computer Science, Harvard University
 - Formação em RPA com UiPath
-- AWS Cloud Practitioner Essentials (curso concluído), AWS Training & Certification
+- Cursos AWS (concluídos), AWS Training & Certification: Cloud Practitioner Essentials e Introduction to Amazon S3
 
 ### Contato
 
